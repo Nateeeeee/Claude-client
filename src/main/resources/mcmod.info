@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "${modid}",
+    "name": "Claude Client",
+    "description": "HvH client for the Rewound server.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "authorList": ["CGM"]
+  }
+]

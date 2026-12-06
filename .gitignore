@@ -1,0 +1,12 @@
+.gradle/
+build/
+run/
+.idea/
+.vscode/
+*.iml
+out/
+backup/
+
+# Trailer sources use music, fonts and sounds that aren't ours to redistribute.
+video/assets/
+video/index.html

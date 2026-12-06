@@ -1,0 +1,25 @@
+{
+  "required": true,
+  "minVersion": "0.7",
+  "package": "${basePackage}.mixin",
+  "refmap": "mixins.${modid}.refmap.json",
+  "compatibilityLevel": "JAVA_8",
+  "client": [
+    "AccessorEntity",
+    "AccessorMinecraft",
+    "AccessorPlayerController",
+    "MixinAbstractClientPlayer",
+    "MixinC03PacketPlayer",
+    "MixinEntity",
+    "MixinEntityRenderer",
+    "MixinEntityLivingBase",
+    "MixinEntityPlayerSP",
+    "MixinItemRenderer",
+    "MixinMinecraft",
+    "MixinNetworkManager",
+    "MixinNetHandlerPlayClient",
+    "MixinPlayerControllerMP",
+    "MixinRenderPlayer",
+    "MixinWorld"
+  ]
+}
