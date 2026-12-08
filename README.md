@@ -27,8 +27,8 @@ Anticheats change, so not every movement mode gets through. Fly in particular is
 ## Install
 
 1. Install Forge `1.8.9-11.15.1.2318`.
-2. Build the jar (below).
-3. Put `build/libs/rewoundclient-0.1.0.jar` in your `mods` folder.
+2. Download `Claude-Client-0.1.0.jar` from the [latest release](https://github.com/Nateeeeee/Claude-client/releases/latest), or build it yourself (below).
+3. Put the jar in your `mods` folder.
 
 ## In game
 
